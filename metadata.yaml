@@ -1,5 +1,5 @@
 homepage: "https://befero.com/"
-documentation: "https://github.com/markoss20/befero-embed-gtm-template#install"
+documentation: "https://github.com/Befero-com/befero-embed-gtm-template#install"
 versions:
   - sha: 32f232e31cd00cd871ef148c0bc2e92627fa6090
     changeNotes: Initial Befero video embeds, popups and web push template.
