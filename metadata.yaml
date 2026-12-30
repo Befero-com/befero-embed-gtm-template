@@ -1,5 +1,7 @@
 homepage: "https://befero.com/"
 documentation: "https://github.com/Befero-com/befero-embed-gtm-template#install"
 versions:
+  - sha: 1197afa42796f0b52447c09e7ef8efca14eb1894
+    changeNotes: Include the Gallery Terms of Service section.
   - sha: 32f232e31cd00cd871ef148c0bc2e92627fa6090
     changeNotes: Initial Befero video embeds, popups and web push template.
